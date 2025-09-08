@@ -3,25 +3,23 @@
 
 - [[Problem-Solving]]
 
-## Lesson 02
+## Lesson 02 - Javascript Loops and Arrays
 
-## Lesson 03
+## Lesson 03 - Javascript Objects
 
-## Lesson 04
+## Lesson 04 - Javascript Algorithms
 
-## Lesson 05
+## Lesson 05 - HTML Basics
 
-## Lesson 06
+## Lesson 06 - CSS Basics
 
-## Lesson 06
+## Lesson 07 - The DOM API
 
-## Lesson 07
+## Lesson 08 - Async Programming
 
-## Lesson 08
+## Lesson 09 - Fetch API
 
-## Lesson 09
+## Lesson 10 - Open API
 
-## Lesson 10
-
-## Lesson 11
+## Lesson 11 - Final Project
 
