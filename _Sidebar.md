@@ -2,6 +2,8 @@
 ## Lesson 01 - Javascript Basics
 
 - [[Problem-Solving]]
+- [[Debugging-Basics]]
+- [[Naming-Conventions]]
 
 ## Lesson 02 - Javascript Loops and Arrays
 
