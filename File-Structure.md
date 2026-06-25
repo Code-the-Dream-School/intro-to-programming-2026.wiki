@@ -1,5 +1,3 @@
-# File Structure
-
 A computer’s file structure is the way it organizes and stores files and folders so the operating system — and you — can find things efficiently. Understanding it is a foundational programming skill because developers constantly move between folders, create files, and run programs from the command line.
 
 Imagine your computer as a giant filing cabinet:
