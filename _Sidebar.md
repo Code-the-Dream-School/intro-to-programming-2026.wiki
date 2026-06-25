@@ -1,6 +1,7 @@
 
 ## Lesson 01 - Javascript Basics
 
+- [[File-Structure]]
 - [[Problem-Solving]]
 - [[Debugging-Basics]]
 - [[Naming-Conventions]]
