@@ -10,21 +10,6 @@ Imagine your computer as a giant filing cabinet:
 - files,
 - or both.
 
-This creates a tree structure:
-________________________________________
-
-Computer
-   - Users
-       - teresa
-           - Documents
-              - notes.txt
-           - Projects
-              - my-app
-                  - index.html
-           - Pictures
-
-________________________________________
-
 Every file and folder has a path, which is like its address.
 
 Example:  /Users/teresa/Projects/my-app/index.html
@@ -41,24 +26,22 @@ ________________________________________
 ## Important File Structure Terms and Concepts
 
 ### Root Directory
-The top-level folder is called the root.
+- The root directory is the top of the file system hierarchy, represented as / on Unix-like systems.
+- On Windows, root differs by drive (e.g., "C:\\" ).
 
 ________________________________________
 ### Absolute vs Relative Paths
 
 Absolute Path: Starts from the root.
 
-Example:
-/Users/teresa/Projects
+Example: **cd /Users/teresa/Projects**  moves you into the Project folder.
 
 Relative Path: Starts from where you currently are.
 
-If you're already in:
-/Users/teresa
+If you're already in:  /Users/teresa
 
-then:
-cd Projects
-works because it’s relative to your current location.
+then: **cd Projects** also moves you into the Projects folder
+
 ________________________________________
 ## Important File Structure Commands
 
@@ -73,15 +56,13 @@ Commands are used in the terminal (command line).
 
 **cd Projects** - go into the projects folder 
 
-**cd . .**  - Go back one level
+**cd ..**  - Go back one level
 
-**cd /**  - Go to the home directory
+**cd /**  - Go to the root directory
 ________________________________________
 ### Creating Files and Folders
 
 **mkdir my-project**  - Create a folder
-
-**touch**  — Create File
 
 **touch index.html**  - Create an empty file
 
@@ -98,6 +79,8 @@ ________________________________________
 ### Removing Files
 
 **rm notes.txt**  - Remove a file
+
+Important note on **rm**.  it permanently deletes files and does not move them to trash in most terminal environments.
 
 ________________________________________
 ### Mental Model to Remember
